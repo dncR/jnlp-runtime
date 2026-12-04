@@ -1,0 +1,6 @@
+# Derleme çıktıları
+/dist/
+/build/
+
+# macOS
+.DS_Store
